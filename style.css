@@ -1,0 +1,724 @@
+*{
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    background-color: #fffdfd;
+    background-image: url('Images/SS.jpg');
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; /* <-- keeps image fixed */
+    position: relative;
+}
+
+.Main_heading{
+    font-size: 2.6rem;
+    display:flex;
+    width:100vw;
+    height: 15vh;
+    flex-direction:row;
+    align-items: center;
+    justify-content: space-evenly;
+    background-image: url('Images/3.jpg');
+    background-size: cover; 
+    z-index: 100;
+    position: fixed;
+}
+
+
+.Main_heading_ss_container{
+    height: 6vh;
+    width: 25vw;
+    background-image: url('Images/3.jpg');
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat; 
+    border-radius: 2rem;
+}
+
+.Main_heading_ss_container:hover{
+    transform: scale(1.1,1.1);
+    transition: 1s;
+}
+
+.Main_heading_ss{
+    font-size: 3rem;
+    font-weight: bold;
+    display: flex;
+    padding-top: 0.7rem;
+    letter-spacing: 0.5rem;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+}
+
+
+
+@media (max-width: 90rem) { 
+    
+    .Main_heading_ss { font-size: 2.8rem; }
+    .Main_heading_HWA { width: 38vw; }
+    .Main_heading_search { width: 14vw; }
+}
+
+
+@media (max-width: 74rem) { 
+   
+    .Main_heading_ss { font-size: 2.4rem; letter-spacing: 0.3rem; }
+    .Main_heading_HWA { width: 45vw; }
+    .Main_heading_ss_container { width: 23vw; }
+    .Main_heading_search { width: 14vw; }
+}
+
+
+@media (max-width: 60rem) { 
+    
+    .Main_heading_ss { font-size: 2rem; }
+    .Main_heading_HWA { width: 50vw; }
+    .Main_heading_ss_container { width: 22vw; }
+    .Main_heading_search { width: 13vw; }
+}
+
+@media (max-width: 48rem) { 
+   
+    .Main_heading { justify-content: space-between; padding: 0 1rem; }
+    .Main_heading_ss_container { width: 22vw; }
+    .Main_heading_HWA { width: 55vw; }
+    .Main_heading_search { width: 18vw; }
+}
+
+@media (max-width: 36rem) { 
+   
+    .Main_heading { gap: 0.5rem; padding: 0 0.5rem; }
+    .Main_heading_ss_container { width: 25vw; }
+    .Main_heading_HWA { width: 60vw; }
+    .Main_heading_search { width: 20vw; }
+    .Data_container_container{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+}
+
+
+.Main_heading_ss:hover{
+    transform: scale(1.1,1.1);
+    transition: 1s;
+}
+
+.Main_heading_HWA{
+    display: flex;
+    height: 6vh;
+    width:24vw;
+    padding-top: 0.7rem;
+    justify-content: space-evenly;
+    list-style: none;
+    background-image: url(Images/3.jpg);
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;
+    border-radius: 2rem;
+}
+
+.Main_heading_HWA:hover{
+    transform: scale(1.1,1.1);
+}
+
+.Main_heading_Home{
+    height: 3.2rem;
+    background-color: rgb(233, 233, 233);
+    border:0.2rem grey;
+    border-radius: 3rem;
+}
+
+.Main_heading_Home:hover {
+  animation: scaleXY 0.5s ease forwards;
+}
+
+@keyframes scaleXY {
+  0% {
+    transform: scaleX(1.9) scaleY(1);
+  }
+  50% {
+    transform: scaleX(1) scaleY(1.5);
+  }
+  100% {
+    transform: scaleX(1) scaleY(1);
+  }
+}
+
+.Main_heading_Wishlist{
+    height: 3.2rem;
+    background-color: rgb(251, 251, 251);
+    border:0.2rem grey;
+    border-radius: 3rem;
+}
+
+.Main_heading_Wishlist {
+  transition: 1s;
+}
+
+.Main_heading_Wishlist:hover {
+  transform: rotate(360deg);
+}
+
+.Main_heading_About{
+    height: 3.2rem;
+    background-color: rgb(248, 248, 248);
+    border:0.2rem grey;
+    border-radius: 3rem;
+}
+
+.Main_heading_About:hover{
+    transform: scale(1.1,1.1);
+    transition: 1s;
+}
+
+
+.Main_heading_search{
+    text-align: center;
+    height: 6vh;
+    width: 15vw;
+    background-color:whitesmoke; 
+    background-size: cover;
+    border-radius: 2rem;
+}
+
+
+.svg_heading {
+    width: 3rem;     
+    height: 3rem;   
+    padding: 0.6rem;   
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%; 
+    transition: transform 0.3s ease;
+}
+
+.Main_heading_HWA svg:hover {
+    transform: scale(1.2);
+    fill: rgb(255, 0, 85);
+}
+
+.Distance_bw_Heading_data{
+    padding-top: 150px;
+}
+
+
+
+.Shoe_container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 32rem;
+    width:20rem;
+    background-color:whitesmoke;
+    border-radius: 8px;
+    border-style: solid;
+    margin: 30px;
+}
+
+
+
+.Shoe_container:hover{
+    transition: 1s;
+    transform: scale(1.1,1.1);
+}
+
+.img_container {
+  position: relative; /* Make it the reference for Heart */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(212, 235, 227);
+  width: 100%;
+  border-radius: 4px;
+}
+
+img{
+    padding-top: 2px;
+    display: inline-block;
+    border-radius: 10px;
+    height: 14rem;
+    width:19rem;
+    z-index: 3;
+}
+
+img:hover{
+    transition: 0.5s;
+    transform: scale(1.1,1.1);
+}
+
+
+
+.Brand{
+    font-size: 28px;
+}
+
+.Type{
+    font-size: 12px;
+    text-decoration: underline;
+    padding-top: 4px;
+}
+
+.Amount{
+    font-weight: bold;
+    padding-top: 2px;
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif;
+}
+.old_Amount{
+    font-size:15px;
+    text-decoration: line-through;
+    padding-left: 8px;
+}
+
+.Discount{
+    font-family:'Times New Roman', Times, serif;
+    color: red;
+}
+
+.rating{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: bold;
+}
+
+.svg_star{
+    margin-top: 5px;
+}
+
+.Add_to_card_container{
+    width: 150px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.BUY{
+    background-color: rgb(255, 5, 5);
+    padding: 5px;
+    font-size: 12px;
+    border-radius: 6px;
+    margin-left: 12px;
+    text-decoration: none;
+    color: black;
+}
+
+.Add_to_cart{
+    font-size: 12px;
+    background-color: rgb(255, 5, 5);
+    padding: 6px;
+    border-radius: 6px;
+}
+
+.Add_to_cart:hover{
+    transition: 0.5s;
+    transform: scale(1.1,1.1);
+}
+.Data_container_container{
+    width: 100%;
+    max-width: 75%;
+    margin: 0 auto;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    justify-items: center; /* centers items in each column */
+    padding: 2rem; /* optional internal padding */
+}
+
+
+.Heart {
+  position: absolute;      
+  top: 10px;            
+  right: 10px;            
+  width: 3rem;             
+  height: 3rem;            
+  z-index: 10;            
+  background-color: rgba(255, 255, 255, 0.7); 
+  border-radius: 20%;    
+  display: flex;          
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease; /* optional hover effect */
+}
+
+.Heart:hover {
+  transform: scale(1.2);    /* small zoom on hover */
+}
+
+.Main_heading_Wishlist {
+  position: relative;
+  display: inline-block;
+}
+
+.sub-style {
+  position: absolute;
+  top: -5px;           /* move slightly above the icon */
+  right: -5px;         /* move slightly to the right */
+  width: 14px;
+  height: 14px;
+  background-color: red;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+  transition: transform 0.3s ease;
+}
+.Delete{
+    position: fixed;
+    top:150px;
+    right:40px;
+    width:40px;
+    height: 40px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    padding-top: 4px;
+}
+
+
+
+.Delete:hover {
+  animation: scaleXY 0.5s ease forwards;
+}
+
+@keyframes scaleXY {
+  0% {
+    transform: scaleX(1.9) scaleY(1);
+  }
+  50% {
+    transform: scaleX(1) scaleY(1.5);
+  }
+  100% {
+    transform: scaleX(1) scaleY(1);
+  }
+}
+
+
+button {
+  border: none;          
+  outline: none;          
+  background: none;      
+  cursor: pointer;       
+}
+
+
+.Addtocartlist {
+    font-size: 15px;
+    width: 110px;
+    height: 45px;
+    background-color: rgb(215, 8, 12);
+    position: fixed;
+    border-radius: 25px;
+    bottom: 70px; /* move below header */
+    right: 40px; /* make it appear at top-right */
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #160000;
+}
+.Addtocartlist:hover{
+    transform: scale(1.1,1.1);
+}
+
+.Addtocartlist1{
+    font-size: 18px;
+    margin-left: 6px;
+}
+
+.Addtocartlist2{
+    margin-right: 1px;
+    width: 18px;
+    height: 18px;
+}
+.CartCount{
+    left:500px;
+    font-size: 13px;
+    margin-left: 12px;
+    margin-top: 1px;
+}
+
+.CartCount:hover{
+    transform: scale(1.2,1.2);
+}
+
+/* ensure parent is the positioning context */
+.data_container {
+  position: relative; /* required so .count positions relative to this box */
+}
+
+/* circular badge that adapts to 1-3 digits and is responsive */
+.count {
+  position: absolute;
+  top: 35px;
+  right: 8px;
+
+  width:66px ;      
+  height: 2.2rem;
+  padding: 0 0.4rem;      /* allows multi-digit numbers */
+  background-color: #e2dbdb; /* vivid red */
+  color: #160000;
+  font-size: 1.2rem;
+  border-radius: 999px; 
+  z-index: 50;
+  display: flex;
+
+}
+
+.dec{
+    width: 16px;
+    height: 16px;
+    background-color: #fff;
+    margin-left: 3px;
+    margin-right: 6px;
+    margin-top: 2.5px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.inc{
+    width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    margin-left: 6px;
+    margin-right: 3px;
+    margin-top: 2.5px;
+    border-radius: 4px;
+}
+.qty{
+    margin-top: 4px;
+}
+
+.inc:hover{
+    background-color: rgb(188, 63, 56);
+}
+.dec:hover{
+    background-color: rgb(255, 130, 13);
+}
+
+/* handle very large numbers (optional visual cap) */
+
+/* smaller screens: scale slightly down */
+
+.Button_remove{
+    margin-top: 7px;
+    padding: 10px;
+    background-color: red;
+    border-radius: 10px;
+}
+
+/* =========================
+   TOTAL AMOUNT CONTAINER
+========================= */
+.total_Amount {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    width: 100%;
+    max-width: 420px;
+
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    background-color: #ffffff;
+
+    color: #000000;
+
+    padding: 18px 22px;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    border-radius: 16px;
+
+    box-shadow: 0 6px 16px rgba(255, 60, 60, 0.25);
+
+    z-index: 1000;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.total_Amount:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 10px 22px rgba(255, 60, 60, 0.35);
+}
+
+/* =========================
+   TOTAL OLD PRICE
+========================= */
+.Total_AMOUNT_Buy_List_old {
+    width: 100%;
+
+    background-color: #f9f9f9;
+    color: #666;
+
+    font-size: 18px;
+    font-weight: 500;
+
+    padding: 10px 14px;
+
+    border-radius: 10px;
+
+    text-decoration: line-through;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   DISCOUNT TEXT
+========================= */
+.discount_on_total_items {
+    width: 100%;
+
+    background-color: #fff4f4;
+    color: #e60000;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    padding: 10px 14px;
+
+    border-radius: 10px;
+
+    text-decoration: underline;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   FINAL TOTAL AMOUNT
+========================= */
+.Total_AMOUNT_Buy_List {
+    width: 100%;
+
+    background-color: rgb(239, 239, 239);
+    color: #000000;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    padding: 14px 18px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.Total_AMOUNT_Buy_List:hover {
+    transform: scale(1.02);
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+}
+
+/* =========================
+   EMPTY WISHLIST TEXT
+========================= */
+.data_wishlist {
+    margin-top: 180px;
+
+    text-align: center;
+
+    font-size: 42px;
+    font-weight: bold;
+
+    color: white;
+
+    letter-spacing: 1px;
+}
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+@media screen and (max-width: 768px) {
+
+    .total_Amount {
+        max-width: 320px;
+
+        bottom: 15px;
+        right: 15px;
+
+        padding: 14px 16px;
+
+        font-size: 20px;
+    }
+
+    .Total_AMOUNT_Buy_List_old,
+    .discount_on_total_items {
+        font-size: 16px;
+    }
+
+    .Total_AMOUNT_Buy_List {
+        font-size: 20px;
+        padding: 12px 14px;
+    }
+
+    .data_wishlist {
+        font-size: 32px;
+        margin-top: 160px;
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media screen and (max-width: 480px) {
+
+    .total_Amount {
+        width: calc(100% - 20px);
+
+        max-width: none;
+
+        right: 10px;
+        left: 10px;
+        bottom: 10px;
+
+        padding: 12px;
+
+        border-radius: 12px;
+    }
+
+    .Total_AMOUNT_Buy_List_old,
+    .discount_on_total_items {
+        font-size: 14px;
+
+        padding: 8px 10px;
+    }
+
+    .Total_AMOUNT_Buy_List {
+        font-size: 18px;
+
+        padding: 10px 12px;
+    }
+
+    .data_wishlist {
+        font-size: 24px;
+
+        margin-top: 140px;
+
+        padding: 0 10px;
+    }
+}
